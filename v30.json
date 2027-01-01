@@ -1,8 +1,10 @@
 {
-  "versionCode": 30,
-  "versionName": "1.5.12",
-  "url": "https://github.com/duoduo-channel-update/channel-content/releases/download/v1.5.12/duoduo-1.5.12.apk",
-  "fileName": "duoduo-1.5.12.apk",
-  "note": "修复：自动更新提示会被「稍后」永久压住的问题。\n现在启动 2.5 秒即检查，稍后仅安静 6 小时。",
-  "force": false
+ "versionCode": 30,
+ "versionName": "1.5.12",
+ "url": "https://cdn.jsdelivr.net/gh/duoduo-channel-update/channel-content@main/apk/duoduo-1.5.12.apk",
+ "url2": "https://github.com/duoduo-channel-update/channel-content/releases/download/v1.5.12/duoduo-1.5.12.apk",
+ "fileName": "duoduo-1.5.12.apk",
+ "size": 12964816,
+ "note": "修复「稍后」永久跳过后不再自动提示；更新下载切换 CDN 加速线路。",
+ "force": false
 }
