@@ -1,10 +1,13 @@
 {
- "versionCode": 32,
- "versionName": "1.5.14",
- "url": "https://cdn.jsdelivr.net/gh/duoduo-channel-update/channel-content@main/apk/duoduo-1.5.14.apk",
- "url2": "https://github.com/duoduo-channel-update/channel-content/releases/download/v1.5.14/duoduo-1.5.14.apk",
- "fileName": "duoduo-1.5.14.apk",
+ "versionCode": 33,
+ "versionName": "1.5.15",
+ "url": "https://aka.doubaocdn.com/s/hcq2kVmvVY",
+ "url2": "https://ghproxy.net/https://github.com/duoduo-channel-update/channel-content/releases/download/v1.5.15/duoduo-1.5.15.apk",
+ "url3": "https://cdn.jsdelivr.net/gh/duoduo-channel-update/channel-content@main/apk/duoduo-1.5.15.apk",
+ "url4": "https://fastly.jsdelivr.net/gh/duoduo-channel-update/channel-content@main/apk/duoduo-1.5.15.apk",
+ "url5": "https://github.com/duoduo-channel-update/channel-content/releases/download/v1.5.15/duoduo-1.5.15.apk",
+ "fileName": "duoduo-1.5.15.apk",
  "size": 12964816,
- "note": "更新下载走 CDN 加速线路，实测可稳定下载。",
+ "note": "下载改为多线路自动降级，不再卡在单一服务器。",
  "force": false
 }
