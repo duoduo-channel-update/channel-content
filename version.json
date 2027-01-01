@@ -1,0 +1,8 @@
+{
+  "versionCode": 25,
+  "versionName": "1.5.7",
+  "url": "https://github.com/duoduo-channel-update/channel-content/releases/download/v1.5.7/duoduo-1.5.7.apk",
+  "fileName": "duoduo-1.5.7.apk",
+  "note": "新增：启动自动检查新版本，可在应用内直接下载并覆盖安装。\n优化：分类切换改为单容器渲染，不再串内容；封面与统计请求全部后台执行。",
+  "force": false
+}
