@@ -1,0 +1,10 @@
+{
+ "versionCode": 32,
+ "versionName": "1.5.14",
+ "url": "https://cdn.jsdelivr.net/gh/duoduo-channel-update/channel-content@main/apk/duoduo-1.5.14.apk",
+ "url2": "https://github.com/duoduo-channel-update/channel-content/releases/download/v1.5.14/duoduo-1.5.14.apk",
+ "fileName": "duoduo-1.5.14.apk",
+ "size": 12964816,
+ "note": "更新下载走 CDN 加速线路，实测可稳定下载。",
+ "force": false
+}
