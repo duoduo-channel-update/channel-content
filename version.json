@@ -1,8 +1,8 @@
 {
-  "versionCode": 28,
-  "versionName": "1.5.10",
-  "url": "https://github.com/duoduo-channel-update/channel-content/releases/download/v1.5.10/duoduo-1.5.10.apk",
-  "fileName": "duoduo-1.5.10.apk",
-  "note": "更新检查改为多源比对，不再受缓存影响。\n「我的」页可看到上次检查结果。",
+  "versionCode": 29,
+  "versionName": "1.5.11",
+  "url": "https://github.com/duoduo-channel-update/channel-content/releases/download/v1.5.11/duoduo-1.5.11.apk",
+  "fileName": "duoduo-1.5.11.apk",
+  "note": "版本更新至 1.5.11。\n本版继续支持应用内自动检查更新、下载并覆盖安装。",
   "force": false
 }
