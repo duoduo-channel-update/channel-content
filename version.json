@@ -1,10 +1,10 @@
 {
- "versionCode": 31,
- "versionName": "1.5.13",
- "url": "https://cdn.jsdelivr.net/gh/duoduo-channel-update/channel-content@main/apk/duoduo-1.5.13.apk",
- "url2": "https://github.com/duoduo-channel-update/channel-content/releases/download/v1.5.13/duoduo-1.5.13.apk",
- "fileName": "duoduo-1.5.13.apk",
+ "versionCode": 32,
+ "versionName": "1.5.14",
+ "url": "https://cdn.jsdelivr.net/gh/duoduo-channel-update/channel-content@main/apk/duoduo-1.5.14.apk",
+ "url2": "https://github.com/duoduo-channel-update/channel-content/releases/download/v1.5.14/duoduo-1.5.14.apk",
+ "fileName": "duoduo-1.5.14.apk",
  "size": 12964816,
- "note": "更新下载走 CDN 加速线路，主线路失败自动切备用；修复「稍后」不再永久压制提示。",
+ "note": "更新下载走 CDN 加速线路，实测可稳定下载。",
  "force": false
 }
