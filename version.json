@@ -1,13 +1,13 @@
 {
- "versionCode": 35,
- "versionName": "1.5.17",
- "fileName": "duoduo-1.5.17.apk",
+ "versionCode": 36,
+ "versionName": "1.5.18",
+ "fileName": "duoduo-1.5.18.apk",
  "size": 13088236,
  "force": false,
- "note": "线上内容改为自动更新，装好后新帖会自动出现。",
- "url": "https://aka.doubaocdn.com/s/L2hkaK4pRI",
- "url2": "https://cdn.jsdelivr.net/gh/duoduo-channel-update/channel-content@main/apk/duoduo-1.5.17.apk",
- "url3": "https://fastly.jsdelivr.net/gh/duoduo-channel-update/channel-content@main/apk/duoduo-1.5.17.apk",
- "url4": "https://gh-proxy.com/https://github.com/duoduo-channel-update/channel-content/releases/download/v1.5.17/duoduo-1.5.17.apk",
- "url5": "https://github.com/duoduo-channel-update/channel-content/releases/download/v1.5.17/duoduo-1.5.17.apk"
+ "note": "内容改为自动更新；安装包换用国内高速下载线路，下载更快。",
+ "url": "https://aka.doubaocdn.com/s/3pypE5IxWQ",
+ "url2": "https://cdn.jsdelivr.net/gh/duoduo-channel-update/channel-content@main/apk/duoduo-1.5.18.apk",
+ "url3": "https://fastly.jsdelivr.net/gh/duoduo-channel-update/channel-content@main/apk/duoduo-1.5.18.apk",
+ "url4": "https://gh-proxy.com/https://github.com/duoduo-channel-update/channel-content/releases/download/v1.5.18/duoduo-1.5.18.apk",
+ "url5": "https://github.com/duoduo-channel-update/channel-content/releases/download/v1.5.18/duoduo-1.5.18.apk"
 }
