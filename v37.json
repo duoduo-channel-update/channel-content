@@ -1,0 +1,13 @@
+{
+ "versionCode": 37,
+ "versionName": "1.5.19",
+ "fileName": "duoduo-1.5.19.apk",
+ "size": 13088236,
+ "force": false,
+ "note": "修复更新后版本号不生效的问题；内容自动更新，下载走国内高速线路。",
+ "url": "https://aka.doubaocdn.com/s/gDiQxd3zUn",
+ "url2": "https://cdn.jsdelivr.net/gh/duoduo-channel-update/channel-content@main/apk/duoduo-1.5.19.apk",
+ "url3": "https://fastly.jsdelivr.net/gh/duoduo-channel-update/channel-content@main/apk/duoduo-1.5.19.apk",
+ "url4": "https://gh-proxy.com/https://github.com/duoduo-channel-update/channel-content/releases/download/v1.5.19/duoduo-1.5.19.apk",
+ "url5": "https://github.com/duoduo-channel-update/channel-content/releases/download/v1.5.19/duoduo-1.5.19.apk"
+}
