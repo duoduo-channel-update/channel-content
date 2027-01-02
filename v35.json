@@ -1,0 +1,12 @@
+{
+ "versionCode": 35,
+ "versionName": "1.5.17",
+ "fileName": "duoduo-1.5.17.apk",
+ "force": false,
+ "note": "修复线上内容不自动更新：内容源改为跟随仓库分支，装好后新帖自动出现。",
+ "url": "https://github.com/duoduo-channel-update/channel-content/releases/download/v1.5.17/duoduo-1.5.17.apk",
+ "url2": "https://gh-proxy.com/https://github.com/duoduo-channel-update/channel-content/releases/download/v1.5.17/duoduo-1.5.17.apk",
+ "url3": "https://ghfast.top/https://github.com/duoduo-channel-update/channel-content/releases/download/v1.5.17/duoduo-1.5.17.apk",
+ "url4": "https://ghproxy.net/https://github.com/duoduo-channel-update/channel-content/releases/download/v1.5.17/duoduo-1.5.17.apk",
+ "url5": "https://raw.githubusercontent.com/duoduo-channel-update/channel-content/main/v35.json"
+}
